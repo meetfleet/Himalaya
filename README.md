@@ -16,7 +16,7 @@
 <h2>Installation</h2>
 
 <p>Clone the repository to your local machine:</p>
-<pre><code>git clone https://github.com/yourusername/webscout.git
+<pre><code>git clone https://github.com/5u5urrus/webscout.git
 cd webscout
 </code></pre>
 
