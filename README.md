@@ -1,5 +1,10 @@
 <h1>WebScout</h1>
 
+<p align="center">
+  <img src="webscout.png" width="100%" alt="GitBlast Banner">
+</p>
+
+
 <p>
   WebScout is a versatile network scanning tool designed to identify live web servers within specified IP ranges or networks. It allows users to customize scans with specific status codes, choose custom ports, selectively scan over HTTP/HTTPS, and provides options for detailed server insights.
 </p>
