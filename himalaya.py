@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-# WebScout: This is a very nice tool, give it a try! 
-# Author: Vahe Demirkhanyan
+# Himalaya: find live web servers across IPs, domains and whole networks.
 import asyncio
 import aiohttp
 import sys
@@ -150,7 +149,7 @@ def build_urls_for_target(target, ports, scheme):
 
 async def main():
     parser = argparse.ArgumentParser(
-        description='Check web servers for live status and optional titles.'
+        description='Himalaya: check web servers for live status and optional titles.'
     )
     parser.add_argument('-timeout', type=float, default=3, help='Set timeout for requests.')
     parser.add_argument('-status', action='store_true', help='Whether to show status codes.')
